@@ -32,7 +32,7 @@ The following naming conventions are encouraged in order to help with code reada
 * Use lower case for all identifiers.
 * All multi-word identifiers are kebab-case (e.g., separated by a `-` character). For example, `loop-counter = 0` or `perform-operation()`.
 
-The following function naming conventions (inspired by Ruby-lang) are encouraged in order to designate certain behaviors:
+The following additional function naming conventions (inspired by Ruby-lang) are encouraged (but not enforced or even recognized by the compiler) in order to designate certain behaviors:
 
 * End a function identifier with a `?` to designate it as a "predicate". A predicate function tests and returns a condition related to its parameters, but does not change program state. For example, `value-in-list?(list, value)`.
 * End a function identifier with a `!` to designate that it modifies the value of its parameters directly. For example, `sort-list!(list)`.
