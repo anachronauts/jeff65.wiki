@@ -30,12 +30,11 @@ The following characters are discouraged because they commonly represent things 
 The following naming conventions are encouraged in order to help with code readability:
 
 * Use lower case for all identifiers.
-* Multi-word variable, struct, and unit identifiers are snake-case (e.g., separated by a `_` character). For example, `loop_counter = 0`.
-* Multi-word function identifiers are kebab-case (e.g., separated by a `-` character). For example, `perform-operation()`.
+* All multi-word identifiers are kebab-case (e.g., separated by a `-` character). For example, `loop-counter = 0` or `perform-operation()`.
 
 The following function naming conventions (inspired by Ruby-lang) are encouraged in order to designate certain behaviors:
 
 * End a function identifier with a `?` to designate it as a "predicate". A predicate function tests and returns a condition related to its parameters, but does not change program state. For example, `value-in-list?(list, value)`.
-* End a function identifier with a `!` to designate that it modifies the value of its parameters. For example, `sort-list!(list)`.
+* End a function identifier with a `!` to designate that it modifies the value of its parameters directly. For example, `sort-list!(list)`.
 
 Note that the `?` convention eliminates the need for predicates like `is-` on function identifiers.
