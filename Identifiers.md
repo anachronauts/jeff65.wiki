@@ -1,6 +1,6 @@
 # Definition
 
-An Identifier token can represent the name of a variable, function, isr, struct, or unit.
+An Identifier token can represent the name of a variable, constant, function, isr, struct, or unit.
 
 When an identifier is defined for the first time, it should follow one of the following keywords: `let`, `constant`, `fun`, `isr`, `struct`, or `use`. In some cases, an optional storage class is allowed between the keyword and the identifier.
 
