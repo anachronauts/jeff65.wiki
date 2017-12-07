@@ -2,9 +2,9 @@
 
 An Identifier token can represent the name of a variable, function, isr, struct, or unit.
 
-Identifiers should follow one of the following keywords: `let`, `fun`, `isr`, `struct`, or `use`.
+When an identifier is defined for the first time, it should follow one of the following keywords: `let`, `constant`, `fun`, `isr`, `struct`, or `use`. In some cases, an optional storage class is allowed between the keyword and the identifier.
 
-In some cases, an optional storage class is allowed between the keyword and the identifier.
+An identifier can be referenced at statement level except in the global scope or within an expression.
 
 The type of a variable (or the return type of a function) is not considered part of the identifier.
 
