@@ -30,8 +30,8 @@ The following characters are discouraged because they commonly represent things 
 The following naming conventions are encouraged in order to help with code readability:
 
 * Use lower case for all identifiers.
-* Multi-word variable, struct, and unit identifiers are separated by a `_` character. For example, `loop_counter = 0`.
-* Multi-word function identifiers are separated by a `-` character. For example, `perform-operation()`.
+* Multi-word variable, struct, and unit identifiers are snake-case (e.g., separated by a `_` character). For example, `loop_counter = 0`.
+* Multi-word function identifiers are kebab-case (e.g., separated by a `-` character). For example, `perform-operation()`.
 
 The following function naming conventions (inspired by Ruby-lang) are encouraged in order to designate certain behaviors:
 
