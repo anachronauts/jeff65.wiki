@@ -38,4 +38,4 @@ The following function naming conventions (inspired by Ruby-lang) are encouraged
 * End a function identifier with a `?` to designate it as a "predicate". A predicate function tests and returns a condition related to its parameters, but does not change program state. For example, `value-in-list?(list, value)`.
 * End a function identifier with a `!` to designate that it modifies the value of its parameters. For example, `sort-list!(list)`.
 
-Note that the `?` convention eliminates the need for predicates like `is_` on function identifiers.
+Note that the `?` convention eliminates the need for predicates like `is-` on function identifiers.
