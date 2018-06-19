@@ -101,3 +101,28 @@ If this section seems like a bit of a cop-out... well, in a sense, it is. If we 
 .. _`grammar file`: https://github.com/jdpage/jeff65/blob/master/jeff65/gold/grammar/Gold.g4
 .. _`ast.py`: https://github.com/jdpage/jeff65/blob/master/jeff65/gold/ast.py
 .. _`Visitor pattern`: https://en.wikipedia.org/wiki/Visitor_pattern
+
+
+Validation & Early Transformations
+----------------------------------
+
+Scoping
+~~~~~~~
+
+Name Resolution
+~~~~~~~~~~~~~~~
+
+Type Checking
+~~~~~~~~~~~~~
+
+Lowering Transformations
+------------------------
+
+Code Generation
+---------------
+
+Assembling
+----------
+
+Linking
+-------
